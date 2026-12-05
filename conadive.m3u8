@@ -1,0 +1,1653 @@
+#EXTM3U x-tvg-url="https://ext.greektv.app/epg/epg.xml.gz"
+#EXTINF:-1 tvg-id="ΕPΤ1.HD..gr" tvg-name="ERT 1" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ert1_4.webp" group-title="Panhellenic",ERT 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://01eb71ee94ba4a1caf54da0c74efefb4.msvdn.net/ept_ch1/ept_ch1/mainabr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ΕΡΤ2.ΣΠΟΡ.HD.gr" tvg-name="ERT 2 SPORTS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ert2sport.webp" group-title="Panhellenic",ERT 2 SPORTS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://01eb71ee94ba4a1caf54da0c74efefb4.msvdn.net/ept_ch2/ept_ch2/mainabr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ΕPΤ3.HD.gr" tvg-name="ERT 3" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ert3_4.webp" group-title="Panhellenic",ERT 3
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT3/default/index.m3u8
+
+#EXTINF:-1 tvg-id="MEGA.HD.gr" tvg-name="MEGA" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/mega.webp" group-title="Panhellenic",MEGA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=Roku%2FDVP-15.6+%2815.6.4.9914-CE%29&x-roku-reserved-dev-id=75ab1929b0c20717db1fd855a37a03a6a621fc3f
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Roku%2FDVP-15.6+%2815.6.4.9914-CE%29&x-roku-reserved-dev-id=75ab1929b0c20717db1fd855a37a03a6a621fc3f
+https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S65837586/neDzj4HuSpPr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ANT1.HD.gr" tvg-name="ANT1" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ant1.webp" group-title="Panhellenic",ANT1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8
+
+
+#EXTINF:-1 tvg-id="ALPHA.HD.gr" tvg-name="ALPHA" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/alpha.webp" group-title="Panhellenic",ALPHA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="STAR.HD.gr" tvg-name="STAR" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/star_3.webp" group-title="Panhellenic",STAR
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://livestar.siliconweb.com/media/star4/star4newhd.m3u8
+
+
+#EXTINF:-1 tvg-id="OPEN.BEYOND.HD.gr" tvg-name="OPEN BEYOND" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/open.webp" group-title="Panhellenic",OPEN BEYOND
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ΣΚΑΪ.ΗD.gr" tvg-name="SKAI" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/skai.webp" group-title="Panhellenic",SKAI
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://skai-live-gr.siliconweb.com/media/cambria4/index.m3u8
+
+#EXTINF:-1 tvg-id="MAK.TV.HD.gr" tvg-name="MAKEDONIA TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/makedonia.webp" group-title="Panhellenic",MAKEDONIA TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8
+
+#EXTINF:-1 tvg-id="BOYΛΗ.gr" tvg-name="VOULI" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/vouli_5.webp" group-title="Panhellenic",VOULI
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8
+
+
+#EXTINF:-1 tvg-id="ΕΡΤ.NEWS.HD.gr" tvg-name="ERT NEWS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertnews1.webp" group-title="Panhellenic",ERT NEWS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
+
+
+#EXTINF:-1 tvg-id="ERT.SPORTS.1.LIVE.gr" tvg-name="ERT SPORTS 1" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertsports_3.webp" group-title="Sports",ERT SPORTS 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports1/default/index.m3u8
+
+#EXTINF:-1 tvg-id="ertsports2" tvg-name="ERT SPORTS 2" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertsports2_2.webp" group-title="Sports",ERT SPORTS 2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports2/default/index.m3u8
+
+#EXTINF:-1 tvg-id="ertsports3" tvg-name="ERT SPORTS 3" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertsports3_2.webp" group-title="Sports",ERT SPORTS 3
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports3/default/index.m3u8
+
+#EXTINF:-1 tvg-id="POKER TV" tvg-name="POKER TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/pokertv.webp" group-title="Sports",POKER TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00218-wptenterprisesi-worldpokertour-vizious/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PAME STOIXIMA RACING" tvg-name="PAME STOIXIMA RACING" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ippodromies.webp" group-title="Sports",PAME STOIXIMA RACING
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://odiehlsmslnew.akamaized.net/hls/live/2112246/odie3/odie.m3u8
+
+#EXTINF:-1 tvg-id="ertsports4" tvg-name="ERT SPORTS 4" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertsports_3.webp" group-title="Sports",ERT SPORTS 4
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports4/default/index.m3u8
+
+#EXTINF:-1 tvg-id="0b4814b9a5e53029e2b9aba64ddc1df0" tvg-name="BILLIARD TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/billiardtv.webp" group-title="Sports",BILLIARD TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15650&avod=1&content_dist_name=livesports&content_channel=Billiard
+
+
+#EXTINF:-1 tvg-id="655b7cbb2c46f300086f0afa" tvg-name="SNOOKER 900" tvg-logo="https://cdn.sanity.io/images/160v8h6k/production/92b207b3677263c75c1e6ca829ff4fbbd47b1152-1667x759.png" group-title="Sports",SNOOKER 900
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://snooker900.tv/api/live/master.m3u8
+
+
+#EXTINF:-1 tvg-id="OUTDOOR ACTION TV" tvg-name="OUTDOOR ACTION TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/outdooractiontv.webp" group-title="Sports",OUTDOOR ACTION TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://careco-outdoor-action-1-us.ono.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TENNIS+" tvg-name="TENNIS+" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/tennis+.webp" group-title="Sports",TENNIS+
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://amg01935-amg01935c1-amgplt0020.playout.now3.amagi.tv/playlist/amg01935-amg01935c1-amgplt0020/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NEXT MEDIA TV" tvg-name="NEXT MEDIA TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/nextmedia.webp" group-title="Sports",NEXT MEDIA TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://mcv.streams.gr/stream/argolidasportstv/index.m3u8
+
+#EXTINF:-1 tvg-id="ertsports5" tvg-name="ERT SPORTS 5" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertsports_3.webp" group-title="Sports",ERT SPORTS 5
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.mimetype=application/dash+xml
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports5/default/index.mpd
+
+#EXTINF:-1 tvg-id="Action.24.gr" tvg-name="ACTION 24" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/action24_3.webp" group-title="Regional",ACTION 24
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Kontra.gr" tvg-name="KONTRA" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/kontra_2.webp" group-title="Regional",KONTRA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Naftemporiki.TV.gr" tvg-name="NAFTEMPORIKI" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/naftemporiki.webp" group-title="Regional",NAFTEMPORIKI
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8
+
+#EXTINF:-1 tvg-id="One.Channel.HD.gr" tvg-name="ONE CHANNEL" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/one.webp" group-title="Regional",ONE CHANNEL
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+http://push-int.siliconweb.com/one/stream/playlist.m3u8
+
+
+#EXTINF:-1 tvg-id="BLUE.SKY.gr" tvg-name="BLUE SKY" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/bluesky_3.webp" group-title="Regional",BLUE SKY
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://cdn5.smart-tv-data.com/bluesky/bluesky-live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ALERT.gr" tvg-name="ALERT" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/alert_3.webp" group-title="Regional",ALERT
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://itv.streams.ovh/ALEERT/ALEERT/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ΒΕΡΓΙΝΑ.gr" tvg-name="VERGINA" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/vergina.webp" group-title="Regional",VERGINA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://verginanews.gr:8443/hls_live/stream1.m3u8
+
+#EXTINF:-1 tvg-id="4E.gr" tvg-name="4E" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/4e_3.webp" group-title="Regional",4E
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ASTRA.TV.gr" tvg-name="ASTRA TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/astra_2.webp" group-title="Regional",ASTRA TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://server.gointernet.gr/live/livestream.m3u8
+
+#EXTINF:-1 tvg-id="BEST.gr" tvg-name="BEST TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/best_3.webp" group-title="Regional",BEST TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://push-int.siliconweb.com/bestTV/stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AEOLOS.gr" tvg-name="AEOLOS TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/aeolos_2.webp" group-title="Regional",AEOLOS TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+http://cdn.istoikona.com/aeolostv/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="EURO.TV.gr" tvg-name="EURO TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/euro_channel_2.webp" group-title="Regional",EURO TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://live20.bozztv.com/akamaissh101/ssh101/eurotvlive/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HLEKTRA TV" tvg-name="HLEKTRA TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/hlektra.webp" group-title="Regional",HLEKTRA TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://live20.bozztv.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ΚΡΗΤΗ.TV.gr" tvg-name="KRITI TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/krititv.webp" group-title="Regional",KRITI TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KΡHTH1.gr" tvg-name="KRITI1" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/kriti1.webp" group-title="Regional",KRITI1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://livetv.streams.ovh:8081/kriti/index.m3u8
+
+
+#EXTINF:-1 tvg-id="ΘΡΑΚΗ.ΝΕΤ.gr" tvg-name="THRAKINET" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/thrakinet_3.webp" group-title="Regional",THRAKINET
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://cdn.onestreaming.com/thrakinettv/thrakinettv/playlist.m3u8
+
+
+#EXTINF:-1 tvg-id="Star.Kentrikis.Ellados.gr" tvg-name="STAR K. ELLADOS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/starke.webp" group-title="Regional",STAR K. ELLADOS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8
+
+
+#EXTINF:-1 tvg-id="ΑΧΕΛΩΟΣ.gr" tvg-name="ACHELOOS TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/acheloos_4.webp" group-title="Regional",ACHELOOS TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://acheloostv.streamings.gr/live/stream/index.m3u8
+
+
+
+#EXTINF:-1 tvg-id="Κρήτη.Νέα.Τηλεόραση.gr" tvg-name="NEA TILEORASI KRITIS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/nea_3.webp" group-title="Regional",NEA TILEORASI KRITIS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://live.neatv.gr:8888/hls/neatv_mid/index.m3u8
+
+
+#EXTINF:-1 tvg-id="CENTER.TV.gr" tvg-name="CENTER TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/centertv_2.webp" group-title="Regional",CENTER TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://eu1.streams.gr:8081/centertv/index.m3u8
+
+
+#EXTINF:-1 tvg-id="ALFA.gr" tvg-name="ALFA" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/alfa_3.webp" group-title="Regional",ALFA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://av.hellasnet.tv/rst/alf/index.m3u8
+
+
+#EXTINF:-1 tvg-id="ART.TV.gr" tvg-name="ART TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/arttv_3.webp" group-title="Regional",ART TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://rtmp.win:3218/live/arttvgr2live.m3u8
+
+
+#EXTINF:-1 tvg-id="CORFU CHANNEL" tvg-name="CORFU CHANNEL" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/corfu.webp" group-title="Regional",CORFU CHANNEL
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://itv.streams.ovh/corfuchannel/corfuchannel/playlist.m3u8
+
+
+#EXTINF:-1 tvg-id="DELTA" tvg-name="DELTA" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/delta_3.webp" group-title="Regional",DELTA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+http://81.171.10.42:554/liveD/DStream.sdp/playlist.m3u8
+
+
+#EXTINF:-1 tvg-id="ΑΙΓΑΙΟ.gr" tvg-name="AIGAIO TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/aigaio.webp" group-title="Regional",AIGAIO TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://fr.crystalweb.net:1936/aigaiotv/aigaiotv/playlist.m3u8
+
+
+#EXTINF:-1 tvg-id="ENA.CHANNEL.gr" tvg-name="ENA CHANNEL" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ena.webp" group-title="Regional",ENA CHANNEL
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8
+
+
+#EXTINF:-1 tvg-id="EPILOGES" tvg-name="EPILOGES" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/epiloges_3.webp" group-title="Regional",EPILOGES
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://gra1.crystalweb.net:1936/epilogestv/epilogestv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="epirustv1" tvg-name="EPIRUS TV1" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/epirus.webp" group-title="Regional",EPIRUS TV1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://pro.free.hr:3068/live/level69live.m3u8
+
+#EXTINF:-1 tvg-id="extrachannel" tvg-name="EXTRA CHANNEL" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/extra.webp" group-title="Regional",EXTRA CHANNEL
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+http://62.1.176.18:8888/extra/index.m3u8
+
+#EXTINF:-1 tvg-id="HIGH.TV.gr" tvg-name="HIGH TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/hightv.webp" group-title="Regional",HIGH TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://live.streams.ovh/hightv/hightv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Ionian.TV.gr" tvg-name="IONIAN CHANNEL" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ionian_2.webp" group-title="Regional",IONIAN CHANNEL
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://stream.ioniantv.gr/ionian/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="LEPANTO.ΤΗΛΕΟΡΑΣΗ.gr" tvg-name="LEPANTO" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/lepanto.webp" group-title="Regional",LEPANTO
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ΛΥΧΝΟΣ.gr" tvg-name="LYCHNOS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/lychnos.webp" group-title="Regional",LYCHNOS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://thor.mental-media.gr:19360/imp/imp.m3u8
+#EXTINF:-1 tvg-id="ΜΕΣΟΓΕΙΟΣ.ΤΗΛΕΟΡΑΣΗ.gr" tvg-name="MESOGEIOS TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/mesogeios.webp" group-title="Regional",MESOGEIOS TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+#KODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fp1.dos.pm%2F
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fp1.dos.pm%2F
+https://rtmp.win:3793/live/mesogeiostvlive.m3u8
+#EXTINF:-1 tvg-id="SAMIAKI TV" tvg-name="SAMIAKI TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/samiaki_2.webp" group-title="Regional",SAMIAKI TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://live.cast-control.eu/samiaki/samiaki/playlist.m3u8
+#EXTINF:-1 tvg-id="syrostv1" tvg-name="SYROS TV1" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/syros_3.webp" group-title="Regional",SYROS TV1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+http://eco.streams.ovh:1935/syrostv1/syrostv1/playlist.m3u8
+#EXTINF:-1 tvg-id="trt" tvg-name="TRT TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/trt2.webp" group-title="Regional",TRT TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://av.hellasnet.tv/rst/trt/index.m3u8
+#EXTINF:-1 tvg-id="tv100" tvg-name="TV 100" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/tv100_5.webp" group-title="Regional",TV 100
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://gwebstream.net/hls/master.m3u8
+#EXTINF:-1 tvg-id="creta" tvg-name="CRETA TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/creta_2.webp" group-title="Regional",CRETA TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://live.streams.ovh/tvcreta/tvcreta/playlist.m3u8
+#EXTINF:-1 tvg-id="TV KOSMOS" tvg-name="TV KOSMOS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/kosmos.webp" group-title="Regional",TV KOSMOS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://gra1.crystalweb.net:1936/tvkosmos/tvkosmos/playlist.m3u8
+#EXTINF:-1 tvg-id="STAR B. ELLADOS" tvg-name="STAR B. ELLADOS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/starve_2.webp" group-title="Regional",STAR B. ELLADOS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://gra1.crystalweb.net:1936/star/star/playlist.m3u8
+#EXTINF:-1 tvg-id="diontv" tvg-name="DION TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/dion.webp" group-title="Regional",DION TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+#KODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Frtmp.win%2F
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Frtmp.win%2F
+https://rtmp.win:3650/live/diontvlive.m3u8
+#EXTINF:-1 tvg-id="START TV" tvg-name="START TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/start_3.webp" group-title="Regional",START TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://live.cast-control.eu/StartMedia/StartMedia/playlist.m3u8
+#EXTINF:-1 tvg-id="EPSILON TILEORASI (ETV)" tvg-name="EPSILON TILEORASI (ETV)" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/etv_4.webp" group-title="Regional",EPSILON TILEORASI (ETV)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://neon.streams.gr:8081/epsilontv/index.m3u8
+#EXTINF:-1 tvg-id="topchannel" tvg-name="TOP CHANNEL" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/top_5.webp" group-title="Regional",TOP CHANNEL
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://fr.crystalweb.net:1936/topchannel/topchannel/playlist.m3u8
+#EXTINF:-1 tvg-id="thessaliatv" tvg-name="THESSALIA TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/thessalia_3.webp" group-title="Regional",THESSALIA TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+#KODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Flive.thessaliatv.gr%2F
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Flive.thessaliatv.gr%2F
+https://thessaliachannel.gr:3339/live/thesstvlive.m3u8
+#EXTINF:-1 tvg-id="gnomitv" tvg-name="GNOMI TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/gnomi_tv_2.webp" group-title="Regional",GNOMI TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://live.streams.ovh:8081/gnomitv/index.m3u8
+#EXTINF:-1 tvg-id="vimatv" tvg-name="VIMA TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/vima.webp" group-title="Regional",VIMA TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://fr.crystalweb.net:1936/vima/vima/playlist.m3u8
+#EXTINF:-1 tvg-id="formediatv" tvg-name="FORMEDIA TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/formedia_3.webp" group-title="Regional",FORMEDIA TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ant.32bit.gr:5443/live/streams/for123456.m3u8
+#EXTINF:-1 tvg-id="ALITHEIA TV" tvg-name="ALITHEIA TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/alitheiatv.webp" group-title="Regional",ALITHEIA TV
+https://www.twitch.tv/alithiavideo
+#EXTINF:-1 tvg-id="kostv" tvg-name="KOS TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/kostv.webp" group-title="Regional",KOS TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://eu1.streams.gr:8081/kostv/index.m3u8
+#EXTINF:-1 tvg-id="PONTOS TV" tvg-name="PONTOS TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/pontoswebtv2.webp" group-title="Regional",PONTOS TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+#KODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Frtmp.win%2F
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Frtmp.win%2F
+https://rtmp.win:3842/live/recme1live.m3u8
+
+
+#EXTINF:-1 tvg-id="Antenna.Drama.gr" tvg-name="ANT1 DRAMA" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ant1.webp" group-title="Cinema",ANT1 DRAMA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://mcdn.antennaplus.gr/live/media0/Drama/HLS/Drama.m3u8
+
+
+#EXTINF:-1 tvg-id="Antenna.Comedy.gr" tvg-name="ANT1 COMEDY" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ant1.webp" group-title="Cinema",ANT1 COMEDY
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://mcdn.antennaplus.gr/live/media0/Comedy/HLS/Comedy.m3u8
+
+#EXTINF:-1 tvg-id="CINEMA CLASSICS" tvg-name="CINEMA CLASSICS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/cinemaclassic.webp" group-title="Cinema",CINEMA CLASSICS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://tv.mediacp.eu:8081/cinemaclassics/playlist.m3u8
+
+
+#EXTINF:-1 tvg-id="GALAXY GR" tvg-name="GALAXY GR" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/galaxy_5.webp" group-title="Cinema",GALAXY GR
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://183.bozztv.com/giatv/giatv-galaxygr/galaxygr/playlist.m3u8
+#EXTINF:-1 tvg-id="SIERRA CHANNEL" tvg-name="SIERRA CHANNEL" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/sierra.webp" group-title="Cinema",SIERRA CHANNEL
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://es1.crystalweb.net:1936/sierra3/sierra3/playlist.m3u8
+#EXTINF:-1 tvg-id="NETMAX" tvg-name="NETMAX" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/netmax_2.webp" group-title="Cinema",NETMAX
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://es1.crystalweb.net:1936/netmaxtv/netmaxtv/playlist.m3u8
+#EXTINF:-1 tvg-id="CHOICE TV" tvg-name="CHOICE TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/choicetv.webp" group-title="Cinema",CHOICE TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://eu1.streams.gr:8081/choicetv/index.m3u8
+#EXTINF:-1 tvg-id="DIAVATA" tvg-name="DIAVATA" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/diavata_3.webp" group-title="Cinema",DIAVATA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://live20.bozztv.com/akamaissh101/ssh101/diavatatvweb/playlist.m3u8
+#EXTINF:-1 tvg-id="GROOVY" tvg-name="GROOVY" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/groovy.webp" group-title="Cinema",GROOVY
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8
+#EXTINF:-1 tvg-id="ELLAS WORLD" tvg-name="ELLAS WORLD" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ellasworld.webp" group-title="Cinema",ELLAS WORLD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ellastvmax.ath.cx/freetv/promo/index.m3u8
+#EXTINF:-1 tvg-id="IONIA TV THESSALONIKI" tvg-name="IONIA TV THESSALONIKI" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ionia3.webp" group-title="Cinema",IONIA TV THESSALONIKI
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://lbgo.bozztv.com/ssh101/ssh101/tvioniathess/playlist.m3u8
+#EXTINF:-1 tvg-id="LAMPSI TV" tvg-name="LAMPSI TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/lampsi2.webp" group-title="Cinema",LAMPSI TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://neon.streams.gr:8081/lampsitv/index.m3u8
+#EXTINF:-1 tvg-id="ELLADA WEB TV" tvg-name="ELLADA WEB TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ellada.webp" group-title="Cinema",ELLADA WEB TV
+https://www.twitch.tv/ellada943fm
+#EXTINF:-1 tvg-id="VILLAGE WORLD" tvg-name="VILLAGE WORLD" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/villageworld.webp" group-title="Cinema",VILLAGE WORLD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ellastvmax.gotdns.com/freetv/village-world/index.m3u8
+#EXTINF:-1 tvg-id="NETV TORONTO" tvg-name="NETV TORONTO" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/netv_toronto.webp" group-title="Cinema",NETV TORONTO
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://eu1.streams.gr:8081/netvtoronto/index.m3u8
+#EXTINF:-1 tvg-id="MR BEAN" tvg-name="MR BEAN" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/mrbean2.webp" group-title="Cinema",MR BEAN
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-id="MADE IN HOLLYWOOD" tvg-name="MADE IN HOLLYWOOD" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/madeinhollywood.webp" group-title="Cinema",MADE IN HOLLYWOOD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MOVIE SPHERE" tvg-name="MOVIE SPHERE" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/moviesphere.webp" group-title="Cinema",MOVIE SPHERE
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MIRAMAX" tvg-name="MIRAMAX" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/miramax.webp" group-title="Cinema",MIRAMAX
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://linear-798.frequency.stream/dist/tcltv/798/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="CLASSIC CINEMA" tvg-name="CLASSIC CINEMA" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/classiccinema.webp" group-title="Cinema",CLASSIC CINEMA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://gsn-cinevault-classics-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FREE ANGEL" tvg-name="FREE ANGEL" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/freeangel.webp" group-title="Cinema",FREE ANGEL
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://kali.vdopanel.com:3722/live/freeangeltvlive.m3u8
+#EXTINF:-1 tvg-id="NEXUS" tvg-name="NEXUS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/nexus.webp" group-title="Cinema",NEXUS
+https://stream-cdn-iad3.vaughnsoft.net/play/live_nexuschannel.flv
+#EXTINF:-1 tvg-id="ASTIR" tvg-name="ASTIR" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/astir.webp" group-title="Cinema",ASTIR
+https://stream-cdn-iad3.vaughnsoft.net/play/live_astir.flv
+#EXTINF:-1 tvg-id="CINERAMA" tvg-name="CINERAMA" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/cinerama.webp" group-title="Cinema",CINERAMA
+https://stream-cdn-iad3.vaughnsoft.net/play/live_cineramachannel.flv
+#EXTINF:-1 tvg-id="GOLDEN CHANNEL" tvg-name="GOLDEN CHANNEL" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/goldenchannel.webp" group-title="Cinema",GOLDEN CHANNEL
+https://stream-cdn-iad3.vaughnsoft.net/play/live_goldenchannel.flv
+#EXTINF:-1 tvg-id="THE ARCHIVE TV" tvg-name="THE ARCHIVE TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/archive.webp" group-title="Cinema",THE ARCHIVE TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://cineverse.g-mana.live/media/09899328-5b22-4d3e-ba1e-111856798c99/playlist_3.m3u8
+#EXTINF:-1 tvg-id="ERT KIDS" tvg-name="ERT KIDS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertkids.webp" group-title="Kids",ERT KIDS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.m3u8
+#EXTINF:-1 tvg-id="WZRA KIDS TV" tvg-name="WZRA KIDS TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/kidstv_2.webp" group-title="Kids",WZRA KIDS TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+http://65.108.62.57:8080/live4/kidshd.m3u8
+#EXTINF:-1 tvg-id="KIDS TV CY" tvg-name="KIDS TV CY" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/wowkids.webp" group-title="Kids",KIDS TV CY
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://571561.gvideo.io/videos/571561_VaPO2RGjAsLiBe4M/master.m3u8
+#EXTINF:-1 tvg-id="DUCK TV" tvg-name="DUCK TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ducktv_2.webp" group-title="Kids",DUCK TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://dz4jacps8l0pw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-h2eezuzejgrr2-ssai-prd/playlist.m3u8
+#EXTINF:-1 tvg-id="MR BEAN KIDS" tvg-name="MR BEAN KIDS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/mrbean3.webp" group-title="Kids",MR BEAN KIDS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
+#EXTINF:-1 tvg-id="KIDS NETWORK" tvg-name="KIDS NETWORK" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/kidsnetwork.webp" group-title="Kids",KIDS NETWORK
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
+#EXTINF:-1 tvg-id="Cartoon Network" tvg-name="CARTOON NETWORK" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/cartoonnetwork.webp" group-title="Kids",CARTOON NETWORK
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+http://23.237.104.106:8080/USA_CARTOON_NETWORK/index.m3u8
+#EXTINF:-1 tvg-id="SAT 7 KIDS" tvg-name="SAT 7 KIDS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/sat7kids_2.webp" group-title="Kids",SAT 7 KIDS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="HAPPY KIDS" tvg-name="HAPPY KIDS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/happykids2.webp" group-title="Kids",HAPPY KIDS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=826
+#EXTINF:-1 tvg-id="KIDS TV" tvg-name="KIDS TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/kidstv.webp" group-title="Kids",KIDS TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+#EXTINF:-1 tvg-id="BABY SHARK TV 1" tvg-name="BABY SHARK TV 1" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/babysharktv2.webp" group-title="Kids",BABY SHARK TV 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/playlist.m3u8
+#EXTINF:-1 tvg-id="KIDS TV 3" tvg-name="KIDS TV 3" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/kidstv.webp" group-title="Kids",KIDS TV 3
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://dbrb49pjoymg4.cloudfront.net/10001/99991107/hls/master.m3u8?ads.xumo_channelId=99991107
+#EXTINF:-1 tvg-id="CARTOON TV 3" tvg-name="CARTOON TV 3" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/cartoontv.webp" group-title="Kids",CARTOON TV 3
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+http://167.249.23.102:8000/play/Cartoonito/index.m3u8
+#EXTINF:-1 tvg-id="CARTOON TV" tvg-name="CARTOON TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/cartoon_tv.webp" group-title="Kids",CARTOON TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://live20.bozztv.com/giatvplayout7/giatv-208314/playlist.m3u8
+#EXTINF:-1 tvg-id="XTREMA RETRO CARTOONS" tvg-name="XTREMA RETRO CARTOONS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/xtrema.webp" group-title="Kids",XTREMA RETRO CARTOONS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
+#EXTINF:-1 tvg-id="CARTOON TV 2" tvg-name="CARTOON TV 2" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/cartoontv3.webp" group-title="Kids",CARTOON TV 2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-kartoonchannel-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="CLASSIC CARTOONS" tvg-name="CLASSIC CARTOONS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/cartoonsclassic.webp" group-title="Kids",CLASSIC CARTOONS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://streams2.sofast.tv/ptnr-yupptv/title-CARTOON-TV-CLASSICS-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/playlist.m3u8
+#EXTINF:-1 tvg-id="LEGO KIDS" tvg-name="LEGO KIDS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/legokids.webp" group-title="Kids",LEGO KIDS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://dh18i7whff86v.cloudfront.net/index.m3u8
+#EXTINF:-1 tvg-id="SMURFS TV" tvg-name="SMURFS TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/smurfs.webp" group-title="Kids",SMURFS TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://d144py1prrd7ns.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-affg2ev32s0dq/smrfe.m3u8
+#EXTINF:-1 tvg-id="CARTOON MOVIES" tvg-name="CARTOON MOVIES" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/cartoon_movies.webp" group-title="Kids",CARTOON MOVIES
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://live20.bozztv.com/giatvplayout7/giatv-211507/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="KIDS TV 2" tvg-name="KIDS TV 2" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/kidstv.webp" group-title="Kids",KIDS TV 2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://jansonmedia-kidstv-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SUPER MARIO TV" tvg-name="SUPER MARIO TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/supermario.webp" group-title="Kids",SUPER MARIO TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://jmp2.uk/rok-a3c405bfca9b525983054aa761b10dfb.m3u8
+#EXTINF:-1 tvg-id="PYLOS TV" tvg-name="PYLOS TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/pylos.webp" group-title="Web TV",PYLOS TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://live20.bozztv.com/akamaissh101/ssh101/28061968/playlist.m3u8
+#EXTINF:-1 tvg-id="meganews" tvg-name="MEGA NEWS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/meganews.webp" group-title="Web TV",MEGA NEWS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://streamcdnh5-c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8
+
+
+#EXTINF:-1 tvg-id="ERT NEWS 2" tvg-name="ERT NEWS 2" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertnews2.webp" group-title="Web TV",ERT NEWS 2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.mimetype=application/dash+xml
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews2/default/index.mpd
+
+#EXTINF:-1 tvg-id="ERT NEWS NOIMATIKI" tvg-name="ERT NEWS NOIMATIKI" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertnews1.webp" group-title="Web TV",ERT NEWS NOIMATIKI
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews_Sign/default/index.m3u8
+
+#EXTINF:-1 tvg-id="ERT NEWS 3" tvg-name="ERT NEWS 3" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertnews3.webp" group-title="Web TV",ERT NEWS 3
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.mimetype=application/dash+xml
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews3/default/index.mpd
+
+
+
+#EXTINF:-1 tvg-id="DESTINATION GREECE TV" tvg-name="DESTINATION GREECE TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/destinationgreece.webp" group-title="Web TV",DESTINATION GREECE TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://2-fss-1.streamhoster.com/pl_148/203374-5434856-1/playlist.m3u8
+
+
+
+#EXTINF:-1 tvg-id="HELLENIC TV" tvg-name="HELLENIC TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/hellenic.webp" group-title="Web TV",HELLENIC TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://l5.cloudskep.com/hellenictv/htv/playlist.m3u8
+#EXTINF:-1 tvg-id="MARON TV" tvg-name="MARON TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/maron_2.webp" group-title="Web TV",MARON TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://fr.crystalweb.net:1936/marontv/marontv/playlist.m3u8
+#EXTINF:-1 tvg-id="MONTREAL GREEK TV" tvg-name="MONTREAL GREEK TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/montreal_3.webp" group-title="Web TV",MONTREAL GREEK TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://live.greektv.ca/hls1/greektv.m3u8
+#EXTINF:-1 tvg-id="NOTIOI TV" tvg-name="NOTIOI TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/notioi.webp" group-title="Web TV",NOTIOI TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://srv.streamserver.gr:3451/stream/play.m3u8
+#EXTINF:-1 tvg-id="ZOUGLA TV" tvg-name="ZOUGLA TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/zougla_3.webp" group-title="Web TV",ZOUGLA TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://zouglacam-mdc-secure.akamaized.net/zouglalive/backup/playlist.m3u8
+#EXTINF:-1 tvg-id="XALASTRA TV" tvg-name="XALASTRA TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/xalastra_2.webp" group-title="Web TV",XALASTRA TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://alpha.streamhub.gr/tv/hls/MWAF31fK8gUQ74QsNYoZI1Ld9NPtyrzm/playlist.m3u8
+#EXTINF:-1 tvg-id="RODOPI TV" tvg-name="RODOPI TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/rodopi.webp" group-title="Web TV",RODOPI TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://fr.crystalweb.net:1936/tvrodopi/tvrodopi/playlist.m3u8
+#EXTINF:-1 tvg-id="EGNATIA TV" tvg-name="EGNATIA TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/egnatia_3.webp" group-title="Web TV",EGNATIA TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://video.streams.ovh:1936/egnatiatv/egnatiatv/playlist.m3u8
+#EXTINF:-1 tvg-id="pellatv" tvg-name="PELLA TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/pella_3.webp" group-title="Web TV",PELLA TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://video.streams.ovh:1936/pellatv/pellatv/playlist.m3u8
+#EXTINF:-1 tvg-id="pronews" tvg-name="PRO NEWS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/pronews_3.webp" group-title="Web TV",PRO NEWS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://pro.free.hr:3887/live/pronewslive.m3u8
+#EXTINF:-1 tvg-id="CHANNEL 8" tvg-name="CHANNEL 8" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/channel8.webp" group-title="Web TV",CHANNEL 8
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://gra1.crystalweb.net:1936/channel8/channel8/playlist.m3u8
+#EXTINF:-1 tvg-id="VOULI TV WORLD" tvg-name="VOULI TV WORLD" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/vouli_5.webp" group-title="Web TV",VOULI TV WORLD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+http://alex9954094.ddns.net:2052/live/test/test/181.m3u8
+#EXTINF:-1 tvg-id="ECCLESIA TV" tvg-name="ECCLESIA TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ecclesia.webp" group-title="Web TV",ECCLESIA TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://liveopen.siliconweb.com/openTvLive/openEcclessia/playlist.m3u8
+#EXTINF:-1 tvg-id="GRD CHANNEL (EOE)" tvg-name="GRD CHANNEL (EOE)" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/grd4.webp" group-title="Web TV",GRD CHANNEL (EOE)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://fr.crystalweb.net:1936/grdchannel/grdchannel/playlist.m3u8
+#EXTINF:-1 tvg-id="NSTV" tvg-name="NSTV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/nstv_3.webp" group-title="Web TV",NSTV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+#KODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Frtmp.win%2F
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Frtmp.win%2F
+https://rtmp.win:3882/live/nstv7live.m3u8
+#EXTINF:-1 tvg-id="PLUTON TV" tvg-name="PLUTON TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/pluton_2.webp" group-title="Web TV",PLUTON TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://web.onair-radio.eu/plutontv/plutontv/playlist.m3u8
+#EXTINF:-1 tvg-id="GREEK VOICE" tvg-name="GREEK VOICE" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/greekvoice2.webp" group-title="Web TV",GREEK VOICE
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+http://65.108.62.57:8080/live/greektv1.m3u8
+#EXTINF:-1 tvg-id="STENT" tvg-name="STENT" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/stent_2.webp" group-title="Web TV",STENT
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://stent-web-tv.b-cdn.net/hls/web/index.m3u8
+#EXTINF:-1 tvg-id="FASHION TV" tvg-name="FASHION TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/fashion_tv_2.webp" group-title="Web TV",FASHION TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
+#EXTINF:-1 tvg-id="IME WEB TV" tvg-name="IME WEB TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/imetv_2.webp" group-title="Web TV",IME WEB TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://theagenis.fhw.gr:4433/hls/maintv/index.m3u8
+#EXTINF:-1 tvg-id="PRO NEWS PRIME" tvg-name="PRO NEWS PRIME" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/pronews_3.webp" group-title="Web TV",PRO NEWS PRIME
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://pro.free.hr:3326/live/patraslive.m3u8
+#EXTINF:-1 tvg-id="NOTOS WEBTV" tvg-name="NOTOS WEBTV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/notos.webp" group-title="Web TV",NOTOS WEBTV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://video.streams.ovh:8081/notos/index.m3u8
+#EXTINF:-1 tvg-id="ORTHODOXIA RADIO" tvg-name="ORTHODOXIA RADIO" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/orthodoxia.webp" group-title="Web TV",ORTHODOXIA RADIO
+https://www.twitch.tv/orthodoxiaradio
+#EXTINF:-1 tvg-id="ILEKTRA" tvg-name="ILEKTRA" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/hlektra.webp" group-title="Web TV",ILEKTRA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://live20.bozztv.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8
+#EXTINF:-1 tvg-id="VOULI TV 2" tvg-name="VOULI TV 2" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/vouli_5.webp" group-title="Web TV",VOULI TV 2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://streamer-cache.grnet.gr/parliament/hls/webtv2.m3u8
+#EXTINF:-1 tvg-id="VOULI TV 3" tvg-name="VOULI TV 3" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/vouli_5.webp" group-title="Web TV",VOULI TV 3
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://streamer-cache.grnet.gr/parliament/hls/webtv3.m3u8
+#EXTINF:-1 tvg-id="GRECA TV" tvg-name="GRECA TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/greca.webp" group-title="Web TV",GRECA TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+http://alex9954094.ddns.net:2052/live/test/test/93.m3u8
+#EXTINF:-1 tvg-id="GREEK USA TV" tvg-name="GREEK USA TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/greektvusa3.webp" group-title="Web TV",GREEK USA TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://live-us-cdn-1.tvstartupengine.com/live/playlist-prod-fd464078-9c51-453a-b3c5-3f512cc5faa7/index.m3u8
+#EXTINF:-1 tvg-id="TOP  TV" tvg-name="TOP  TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/toptv.webp" group-title="Web TV",TOP  TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://webtv.topwebhost.gr:3565/stream/play.m3u8
+#EXTINF:-1 tvg-id="AGIOS IOANNIS MANTOUDI" tvg-name="AGIOS IOANNIS MANTOUDI" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/mantoudi.webp" group-title="Web TV",AGIOS IOANNIS MANTOUDI
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://mcv.streams.gr/stream/agiosioannistheologoslivetv/index.m3u8
+#EXTINF:-1 tvg-id="DTA AIGINAS" tvg-name="DTA AIGINAS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/dta.webp" group-title="Web TV",DTA AIGINAS
+https://www.twitch.tv/dtatvtop
+#EXTINF:-1 tvg-id="EVRIPOS TV" tvg-name="EVRIPOS TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/evripos.webp" group-title="Web TV",EVRIPOS TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://media2.streambrothers.com:1936/8328/8328/chunklist_w227018178.m3u8
+#EXTINF:-1 tvg-id="GREECE 24" tvg-name="GREECE 24" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/omogenia.webp" group-title="Web TV",GREECE 24
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://live20.bozztv.com/akamaissh101/ssh101/greece24/playlist.m3u8
+#EXTINF:-1 tvg-id="XYLAGANY TRADITION" tvg-name="XYLAGANY TRADITION" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/xylagani.webp" group-title="Web TV",XYLAGANY TRADITION
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://fr.crystalweb.net:1936/xiylaganiparadosi/xiylaganiparadosi/playlist.m3u8
+#EXTINF:-1 tvg-id="PAKOE" tvg-name="PAKOE" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/pakoe.webp" group-title="Web TV",PAKOE
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://euc12.playlist.ttvnw.net/v1/playlist/Cq0Fw3a1LF59wi2Hhsmk4ZEcnf9Iz_D3FBHEvF_-acAixFC7TH4WTKLqhUrVzb09KLpdyAEawaPFZ9tA1WdhuffwCjcLTOOa3jVRzS-di6boM5aSoT5A8uKnnEoBE4HCpy6Vg9JtPSREd_ntkk35blUJaV1tCvU4Lf3G910dtyiZcvO-mOxofnjyM94QGVdGg3s8VSv6P9dTNnoPlS-66smrHaZYPzqtEkAVf_Du_mFuEfPHIFOZEh55CD7Wbcj6X_2irOtfKRttOpmTFF4BEleCdpBdH9fgvcOTWcUJ4z5GfidLs5H2YJd-mY8QjGyL53DPtQRD061YsG7TgKvNzgF9VbisRP2FfurBaDQnqG5AazvByJDAX7U1VSZ4x6h8swUpSOR6wSaOAIXVcEUj6Zt8uln_ac_RvubcbhsMxeZHxIckYSDAGysZjPczu1I04or_ABsosXpwCpAx1fpaAUbHPLeR81pEcgfuJpX2QfP5Q-i7ltLz_k8Pe4iIhIzfLkmN3Ur_ZLqaxfa3-1y3ZHARHTrBL4pxsmJOA-kyh2dwwOgWgKiDnzdyafMnZ3qolj3PxLF7qeJBy6GZFHgg2AW01VCoHWUcJ6BLNgzFKGZQvPLV3bFLOQl9Xg-4_-FRBxJPmuYuLG8Chs5VrjOmRLYZjT0xqd-wZ-6ClFV5jYuB0iYSBFYR__KPc36fphfqSwtrRGiFZ4idXHEp-PsO21KMvdaSXAiuj1JrYDXbTWEialvCKgQz-1ClbVH6GSQCT8hoN2TlvO8JP6Y1NE_srfNZ52cbOeg7ItzFSJnO6h1NxBKsdtvAX06w7JnAVBKRpL4_xnJNxvrsy1qCNp49TnzBydPL6v8wi1gWoPwD4O6mTZ6L6_YWNARO_Mo1Tv7aCxfzVFFVXyKXniThudpp6hoMRcDO5fgJJzMhp-4vIAEqCWV1LXdlc3QtMjCgEA.m3u8
+#EXTINF:-1 tvg-id="ERT COSMOS" tvg-name="ERT COSMOS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertworld_3.webp" group-title="International",ERT COSMOS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
+#EXTINF:-1 tvg-id="starint" tvg-name="STAR INTERNATIONAL" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/star.webp" group-title="International",STAR INTERNATIONAL
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://livestar.siliconweb.com/media/star_int/star_int.m3u8
+#EXTINF:-1 tvg-id="RIK SAT CY" tvg-name="RIK SAT CY" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/riksat_3.webp" group-title="International",RIK SAT CY
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Euronews.Greek.gr" tvg-name="EURONEWS GR" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/euronews.webp" group-title="International",EURONEWS GR
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8
+
+#EXTINF:-1 tvg-id="Deutsche.Welle.English.HD.gr" tvg-name="DW" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/dw.webp" group-title="International",DW
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/DW/default/index.m3u8
+
+
+#EXTINF:-1 tvg-id="TV5MONDE.gr" tvg-name="TV5 MONDE EUROPE" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/tv5monde.webp" group-title="International",TV5 MONDE EUROPE
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8
+
+
+#EXTINF:-1 tvg-id="BBC.News.gr" tvg-name="BBC WORLD NEWS" tvg-logo="https://ichef.bbci.co.uk/news/480/cpsprodpb/F5F6/production/_96566926_bbc_wn_rgb.png.webp" group-title="International",BBC WORLD NEWS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_sd_abr_v2.m3u8
+
+#EXTINF:-1 tvg-id="SKY NEWS INTERNATIONAL" tvg-name="SKY NEWS INTERNATIONAL" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/skynews.webp" group-title="International",SKY NEWS INTERNATIONAL
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://d3f4oii5n0oeqi.cloudfront.net/11701/88814560/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88814560&ads.xumo_streamId=88814560&declaredCC1Language=en&ads.caid=SkyNews&ads.csid=tcl2_us_nbcuskynews_ssai&ads.xumo_ifaType=%5BIFA_TYPE%5D&ads.xumo_ifa=%5BIFA%5D&ads.appName=%5BAPP_NAME%5D&ads.appVersion=%5BAPP_VERSION%5D&ads._fw_app_bundle=%5BTCL_APP_BUNDLE%5D&ads.genre=News&ads._fw_content_category=IAB12&ads._fw_content_genre=news&ads._fw_content_language=en&ads._fw_content_rating=tv-g&ads._fw_deviceMake=%5BDEVICE_MAKE%5D&ads._fw_device_model=%5BDEVICE_MODEL%5D&ads._fw_devicetype=3-Connected_TV&ads._fw_coppa=0&ads._fw_is_lat=%5BLMT%5D&ads._fw_us_privacy=%5BUS_PRIVACY%5D&ads._fw_h_x_country=US&ads._fw_player_width=%5BPLAYER_WIDTH%5D&ads._fw_player_height=%5BPLAYER_HEIGHT%5D&ads.xumo_contentId=3455&ads.xumo_contentName=SkyNews&ads.xumo_providerId=3455&ads.xumo_providerName=SkyNews&ads.xumo_channelName=SkyNews&ads._fw_app_store_url=%5BTCL_APP_STORE_URL%5D
+
+
+
+#EXTINF:-1 tvg-id="YAHOO! FINANCE" tvg-name="YAHOO! FINANCE" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/yahoo2.webp" group-title="International",YAHOO! FINANCE
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://d1ewctnvcwvvvu.cloudfront.net/playlist.m3u8
+
+#EXTINF:-1 tvg-id="WELLBEING TV" tvg-name="WELLBEING TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/wellbeingtv.webp" group-title="International",WELLBEING TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01255-secomcofites-my-myzen-en-plex/playlist.m3u8
+
+
+#EXTINF:-1 tvg-id="SPACE LIVE" tvg-name="SPACE LIVE" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/spacelive.webp" group-title="International",SPACE LIVE
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://dbrb49pjoymg4.cloudfront.net/10001/99951545/hls/playlist.m3u8?ads.xumo_channelId=99951545&ads.xumo_streamId=99951545&ads.channelId=99951545&ads.channelName=ITVSpaceLive_ca&ads.caid=ITVSpaceLive&ads.csid=xumo_web_ITVSpaceLive_ssai&ads.genre=IAB5,IAB15&ads._fw_content_genre=IAB5,IAB15&ads._fw_coppa=0&ads.xumo_contentId=4427&ads.xumo_contentName=ITVSpaceLive&ads.xumo_providerId=4427&ads.xumo_providerName=ITVSpaceLive&ads._fw_ifa_type=&ads._fw_did=083e354e-bfb9-4331-93a1-4b03f1a20452&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay
+
+
+#EXTINF:-1 tvg-id="EBS" tvg-name="EBS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ebs.webp" group-title="International",EBS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://streams.prd.commavservices.eu/live/ebs/index.m3u8
+
+
+#EXTINF:-1 tvg-id="EBS PLUS" tvg-name="EBS PLUS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ebsplus.webp" group-title="International",EBS PLUS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8?languages=gre,
+
+
+#EXTINF:-1 tvg-id="MYSTERY TV" tvg-name="MYSTERY TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/mysterytv.webp" group-title="International",MYSTERY TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://aenetworks-mysterytv-rakuten.amagi.tv/playlist.m3u8
+
+
+#EXTINF:-1 tvg-id="ERT COSMOS CYPRUS" tvg-name="ERT COSMOS CYPRUS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertworld_3.webp" group-title="International",ERT COSMOS CYPRUS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ertflix.ascdn.broadpeak.io/ertlive/ertworldc/default/index.m3u8
+
+
+#EXTINF:-1 tvg-id="CNN.gr" tvg-name="CNN INTERNATIONAL" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/cnn.webp" group-title="International",CNN INTERNATIONAL
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
+
+
+
+#EXTINF:-1 tvg-id="Al.Jazeera.English.HD.gr" tvg-name="AL JAZEERA" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/aljazeera.webp" group-title="International",AL JAZEERA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://dash4.antik.sk/live/test_aljazeera_eng/playlist.m3u8
+
+
+#EXTINF:-1 tvg-id="BLOOMBERG TV EUROPE" tvg-name="BLOOMBERG TV EUROPE" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/bloomberg.webp" group-title="International",BLOOMBERG TV EUROPE
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://bloomberg.com/media-manifest/streams/eu.m3u8
+
+
+#EXTINF:-1 tvg-id="Euronews.English.gr" tvg-name="EURONEWS EN" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/euronews.webp" group-title="International",EURONEWS EN
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://cdn-euronews.akamaized.net/live/eds/euronews-en/25031/index.m3u8
+
+
+#EXTINF:-1 tvg-id="FOX NEWS" tvg-name="FOX NEWS" tvg-logo="https://banner2.cleanpng.com/20180609/hpb/aa8clhlcx.webp" group-title="International",FOX NEWS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
+
+
+
+#EXTINF:-1 tvg-id="ALPHA CY" tvg-name="ALPHA CY" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/alphacy.webp" group-title="Pancypriot",ALPHA CY
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://l4.cloudskep.com/alphacyp/acy/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTAvNS8yMDI2IDM6NTA6NTkgUE0maGFzaF92YWx1ZT1iZXlia3ZScGNhT0JaMzJzSkFnNkhnPT0mdmFsaWRtaW51dGVzPTMw
+
+#EXTINF:-1 tvg-id="ANT1 CY" tvg-name="ANT1 CY" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ant1cy.webp" group-title="Pancypriot",ANT1 CY
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="omega" tvg-name="OMEGA" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/omega_3.webp" group-title="Pancypriot",OMEGA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8
+
+#EXTINF:-1 tvg-id="rikhd" tvg-name="RIK HD" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/rikhd_2.webp" group-title="Pancypriot",RIK HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://l6.cloudskep.com/rikct/rikhd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SIGMA CY" tvg-name="SIGMA CY" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/sigma_2.webp" group-title="Pancypriot",SIGMA CY
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://sl3.sigmatv.com/hls/live.m3u8
+
+#EXTINF:-1 tvg-id="berginacy" tvg-name="VERGINA CY" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/vergina_2.webp" group-title="Pancypriot",VERGINA CY
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://verginanews.gr:8443/hls_live/stream2.m3u8
+
+#EXTINF:-1 tvg-id="RIK.1.gr" tvg-name="RIK 1" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/rik1_3.webp" group-title="Pancypriot",RIK 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://l6.cloudskep.com/rikct/rik1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RIK.2.gr" tvg-name="RIK 2" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/rik2_3.webp" group-title="Pancypriot",RIK 2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://l6.cloudskep.com/rikct/rik2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="VOULI TV CY" tvg-name="VOULI TV CY" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/voulitv.webp" group-title="Pancypriot",VOULI TV CY
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://dev.aftermind.xyz/hls/unitrust/voulitv/index.m3u8?token=8TXWzhY3h6jrzqEqx
+
+#EXTINF:-1 tvg-id="ALFA SPORTS CY" tvg-name="ALFA SPORTS CY" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/alfasports_3.webp" group-title="Pancypriot",ALFA SPORTS CY
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://dev.aftermind.xyz/hls/unitrust/alfasports/index.m3u8?token=8TXWzhY3h6jrzqEqx
+
+#EXTINF:-1 tvg-id="FAROS 1 CY" tvg-name="FAROS 1 CY" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/faros_3.webp" group-title="Pancypriot",FAROS 1 CY
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://s1.cystream.net/live/faros1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FAROS 2 CY" tvg-name="FAROS 2 CY" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/faros_3.webp" group-title="Pancypriot",FAROS 2 CY
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://s1.cystream.net/live/faros2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PLUS" tvg-name="PLUS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/plus_2.webp" group-title="Pancypriot",PLUS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.mimetype=application/dash+xml
+https://vid1.smartscreen-data.com/PLUS/PLUS/manifest.mpd
+
+#EXTINF:-1 tvg-id="XPLORE" tvg-name="XPLORE" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/xplore_2.webp" group-title="Pancypriot",XPLORE
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+http://web.onair-radio.eu:1935/explorecy/explorecy/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ONE CHANNEL CY" tvg-name="ONE CHANNEL CY" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/one.webp" group-title="Pancypriot",ONE CHANNEL CY
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.mimetype=application/dash+xml
+https://vid1.smartscreen-data.com/ONECHANNELCY/ONECHANNELCY/manifest.mpd
+
+#EXTINF:-1 tvg-id="madtv" tvg-name="MAD TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/madtv.webp" group-title="Music",MAD TV
+twr:1RKjpbEnNEpJw
+#EXTINF:-1 tvg-id="ERT 90S RADIO" tvg-name="ERT 90S RADIO" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertmusic.webp" group-title="Music",ERT 90S RADIO
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://radio.siliconweb.com/radio/radio90s-video/chunks.m3u8
+#EXTINF:-1 tvg-id="ERT VINTAGE RADIO" tvg-name="ERT VINTAGE RADIO" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertmusic.webp" group-title="Music",ERT VINTAGE RADIO
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://radio.siliconweb.com/radio/vintage-radio-video/playlist.m3u8
+#EXTINF:-1 tvg-id="ERT 80S RADIO" tvg-name="ERT 80S RADIO" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertmusic.webp" group-title="Music",ERT 80S RADIO
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://radio.siliconweb.com/radio/radio80s-video/playlist.m3u8
+#EXTINF:-1 tvg-id="BEST OF  80S" tvg-name="BEST OF  80S" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/bestof80s2.webp" group-title="Music",BEST OF  80S
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://d1n314cytqn9r3.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bklagqy82v0pr/XITE_80s_Flashback.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=1YNY&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.service_id=USBB320000647
+#EXTINF:-1 tvg-id="BEST OF 90S" tvg-name="BEST OF 90S" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/bestof90s2.webp" group-title="Music",BEST OF 90S
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://d284aawtm5vi48.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fjdfi2br1jtq7/XITE_90s_Throwback.m3u8
+#EXTINF:-1 tvg-id="MESSATIDA" tvg-name="MESSATIDA" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/messatida.webp" group-title="Music",MESSATIDA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://rtmp.streams.ovh:8081/mtv/index.m3u8
+#EXTINF:-1 tvg-id="BEST OF 70S" tvg-name="BEST OF 70S" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/bestof70s2.webp" group-title="Music",BEST OF 70S
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="BEST OF 00S" tvg-name="BEST OF 00S" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/bestof00s2.webp" group-title="Music",BEST OF 00S
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="MAD WORLD" tvg-name="MAD WORLD" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/madworld.webp" group-title="Music",MAD WORLD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ellastvmax.gotdns.com/freetv/madworldtv/index.m3u8
+#EXTINF:-1 tvg-id="PANIK TV" tvg-name="PANIK TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/panik.webp" group-title="Music",PANIK TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
+#EXTINF:-1 tvg-id="REAL MUSIC TV" tvg-name="REAL MUSIC TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/realmusic_2.webp" group-title="Music",REAL MUSIC TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://webtv.topwebhost.gr:3302/stream/play.m3u8
+#EXTINF:-1 tvg-id="RED MUSIC" tvg-name="RED MUSIC" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/redmusic.webp" group-title="Music",RED MUSIC
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://fr.crystalweb.net:1936/redmusic/redmusic/playlist.m3u8
+#EXTINF:-1 tvg-id="REMEMBER THE 80S" tvg-name="REMEMBER THE 80S" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/remember80s.webp" group-title="Music",REMEMBER THE 80S
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991742
+#EXTINF:-1 tvg-id="REMEMBER THE 90S" tvg-name="REMEMBER THE 90S" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/remember90s.webp" group-title="Music",REMEMBER THE 90S
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=3028
+#EXTINF:-1 tvg-id="BARAZA TV GREEK HITS" tvg-name="BARAZA TV GREEK HITS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/baraza_2.webp" group-title="Music",BARAZA TV GREEK HITS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://eco.streams.ovh:8081/barazatv/index.m3u8
+#EXTINF:-1 tvg-id="BARAZA TV RELAXING" tvg-name="BARAZA TV RELAXING" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/baraza_2.webp" group-title="Music",BARAZA TV RELAXING
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8
+#EXTINF:-1 tvg-id="BARAZA TV HITS" tvg-name="BARAZA TV HITS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/baraza_2.webp" group-title="Music",BARAZA TV HITS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://rtmp.streams.ovh:1936/barazarelax/barazazararelax/barazarelax/playlist.m3u8
+#EXTINF:-1 tvg-id="BARAZA TV DJ MUSIC" tvg-name="BARAZA TV DJ MUSIC" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/baraza_2.webp" group-title="Music",BARAZA TV DJ MUSIC
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://gra1.crystalweb.net:1936/barazadjmusic/barazadjmusic/playlist.m3u8
+#EXTINF:-1 tvg-id="BARAZA TV" tvg-name="BARAZA TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/baraza_2.webp" group-title="Music",BARAZA TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://media2.streambrothers.com:19360/jrmrzudjpv/jrmrzudjpv.m3u8
+#EXTINF:-1 tvg-id="RELOAD PLAY" tvg-name="RELOAD PLAY" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/reloadplay.webp" group-title="Music",RELOAD PLAY
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://web.onair-radio.eu/video/video/playlist.m3u8
+#EXTINF:-1 tvg-id="AVANTI TV" tvg-name="AVANTI TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/avant.webp" group-title="Music",AVANTI TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://avantitv.siliconweb.com/dmg/avantitv/playlist.m3u8
+#EXTINF:-1 tvg-id="BARAZA TV GREEK LAIKA" tvg-name="BARAZA TV GREEK LAIKA" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/baraza_2.webp" group-title="Music",BARAZA TV GREEK LAIKA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://gra1.crystalweb.net:1936/barazatv/barazatv/playlist.m3u8
+#EXTINF:-1 tvg-id="MESSINIA TV" tvg-name="MESSINIA TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/messinia.webp" group-title="Music",MESSINIA TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+#KODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Frtmp.win%2F
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Frtmp.win%2F
+https://rtmp.win:3373/live/messiniatvlive.m3u8
+#EXTINF:-1 tvg-id="ONAR RADIO" tvg-name="ONAR RADIO" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/onar.webp" group-title="Music",ONAR RADIO
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://stream.onarradio.com/hls/onartv.m3u8
+#EXTINF:-1 tvg-id="ERT NOW HITS RADIO" tvg-name="ERT NOW HITS RADIO" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ertmusic.webp" group-title="Music",ERT NOW HITS RADIO
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://radio.siliconweb.com/radio/hits-radio-video/playlist.m3u8
+#EXTINF:-1 tvg-id="PLAY TV" tvg-name="PLAY TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/playtv5.webp" group-title="Music",PLAY TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://web.onair-radio.eu/Alpha-Host/Alpha-Host/playlist.m3u8
+#EXTINF:-1 tvg-id="NRG TV" tvg-name="NRG TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/nrg_3.webp" group-title="Music",NRG TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+http://tv.nrg91.gr:1935/onweb/live/playlist.m3u8
+#EXTINF:-1 tvg-id="V2BEAT LIVE" tvg-name="V2BEAT LIVE" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/v2beat2.webp" group-title="Music",V2BEAT LIVE
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://abr.de1se01.v2beat.live/live/live6/chunks.m3u8
+#EXTINF:-1 tvg-id="ELLINIKOS FM" tvg-name="ELLINIKOS FM" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/ellinikos.webp" group-title="Music",ELLINIKOS FM
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+#KODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Frtmp.win%2F
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Frtmp.win%2F
+https://rtmp.win:3603/live/ellinikosfmlive.m3u8
+#EXTINF:-1 tvg-id="DANCE TV" tvg-name="DANCE TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/dancetv.webp" group-title="Music",DANCE TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
+#EXTINF:-1 tvg-id="CLUBBING TV" tvg-name="CLUBBING TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/clubbingtv.webp" group-title="Music",CLUBBING TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="JACKSON PALACE" tvg-name="JACKSON PALACE" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/jackson_palace.webp" group-title="Music",JACKSON PALACE
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://rtmp.streams.ovh:8081/jacksonmusictv/index.m3u8
+#EXTINF:-1 tvg-id="KLIK FM" tvg-name="KLIK FM" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/kliktv.webp" group-title="Music",KLIK FM
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://cdn.onestreaming.com/klikfmcy/klikfmcyprus/playlist.m3u8
+#EXTINF:-1 tvg-id="CONCERTS TV" tvg-name="CONCERTS TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/temp.webp" group-title="Music",CONCERTS TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="DOS TV" tvg-name="DOS TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/dos.webp" group-title="Music",DOS TV
+https://rdst.win:59000/dos.webm
+#EXTINF:-1 tvg-id="DEEJAY TV" tvg-name="DEEJAY TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/deejaytv2.webp" group-title="Music",DEEJAY TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://streamcdnb4-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
+#EXTINF:-1 tvg-id="RETRO MUSIC" tvg-name="RETRO MUSIC" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/retromusic2.webp" group-title="Music",RETRO MUSIC
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
+#EXTINF:-1 tvg-id="M2O TV" tvg-name="M2O TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/m2o.webp" group-title="Music",M2O TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://streamcdnm2-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
+#EXTINF:-1 tvg-id="HOTBEATS TV" tvg-name="HOTBEATS TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/hotbeatstv.webp" group-title="Music",HOTBEATS TV
+https://www.twitch.tv/hotbeatstv
+#EXTINF:-1 tvg-id="TOMORROWLAND TV" tvg-name="TOMORROWLAND TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/tmr1.webp" group-title="Music",TOMORROWLAND TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://playerservices.streamtheworld.com/api/livestream-redirect/OWR_INTERNATIONAL_ADP.m3u8
+#EXTINF:-1 tvg-id="RADIO EIRHNH TV" tvg-name="RADIO EIRHNH TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/radioeirhnh.webp" group-title="Music",RADIO EIRHNH TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://nasos.24hosting.gr:3580/live/nasoslive.m3u8
+#EXTINF:-1 tvg-id="RADIO BLACKMAN" tvg-name="RADIO BLACKMAN" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/blackman.webp" group-title="Music",RADIO BLACKMAN
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://rtmp.win:3830/live/blackmanlive.m3u8
+#EXTINF:-1 tvg-id="TROPICAL TV" tvg-name="TROPICAL TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/tropical.webp" group-title="Music",TROPICAL TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://server80.servistreaming.com:3074/stream/play.m3u8
+#EXTINF:-1 tvg-id="CLASSIC ARTS TV" tvg-name="CLASSIC ARTS TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/classicarts.webp" group-title="Music",CLASSIC ARTS TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
+#EXTINF:-1 tvg-id="ROCK X METAL" tvg-name="ROCK X METAL" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/classicrock.webp" group-title="Music",ROCK X METAL
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://d198ro05q94rc4.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c5xdq9qwilrd2/XITE_Rock_On.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=1YNY&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.service_id=USBB2300004KV
+#EXTINF:-1 tvg-id="KISS" tvg-name="KISS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/kissfm.webp" group-title="Music",KISS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://livestream.siliconweb.com/live/kissfm/index.m3u8
+
+
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-60b0f65c0c8ffb002c821a75" tvg-name="Qwest TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9625dc39-aca4-4f28-91ca-e2b61c6c726a/Channel_Hero_Logo_-_1500x1000.png" group-title="Music",Qwest TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://qwest-jazz-plex.amagi.tv/playlist.m3u8
+
+
+#EXTINF:-1 tvg-id="KONITSA TV" tvg-name="KONITSA TV" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/konitsa.webp" group-title="Music",KONITSA TV
+https://www.twitch.tv/konitsaplustv
+#EXTINF:-1 tvg-id="Mega.Cosmos.gr" tvg-name="MEGA COSMOS" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/mega.webp" group-title="International",MEGA COSMOS
+http://cdn.smart-tv-data.com/mega/MegaCosmos/mpeg.2ts
+#EXTINF:-1 tvg-id="atticatv" tvg-name="ATTICA TV" tvg-logo="https://assets.greektv.app/logos/attica.png" group-title="Regional",ATTICA TV
+https://anacon.org/app/chans/gr/atticatvimage.php
+#EXTINF:-1 tvg-id="risetv" tvg-name="RISE TV" tvg-logo="https://assets.greektv.app/logos/risetv.png" group-title="Regional",RISE TV
+https://anacon.org/app/chans/gr/riseimage.php
+#EXTINF:-1 tvg-id="VERGINA 1" tvg-name="VERGINA 1" tvg-logo="https://assets.greektv.app/logos/vergina1.png" group-title="Regional",VERGINA 1
+https://anacon.org/app/chans/gr/vergina1image.php
+#EXTINF:-1 tvg-id="TV100" tvg-name="TV100" tvg-logo="https://assets.greektv.app/logos/tv100.png" group-title="Regional",TV100
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://gwebstream.net/hls/master.m3u8
+#EXTINF:-1 tvg-id="NEA" tvg-name="NEA" tvg-logo="https://assets.greektv.app/logos/neatvcrete.png" group-title="Regional",NEA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://live.neatv.gr:8888/hls/neatv.m3u8
+#EXTINF:-1 tvg-id="notostv" tvg-name="NOTOS TV" tvg-logo="https://assets.greektv.app/logos/notostv.png" group-title="Regional",NOTOS TV
+https://anacon.org/app/chans/gr/notosimage
+#EXTINF:-1 tvg-id="sitiatv" tvg-name="SITIA TV" tvg-logo="https://assets.greektv.app/logos/sitia.png" group-title="Regional",SITIA TV
+https://anacon.org/app/chans/gr/siteiaimage
+#EXTINF:-1 tvg-id="STAR K.E." tvg-name="STAR K.E." tvg-logo="https://assets.greektv.app/logos/starke.png" group-title="Regional",STAR K.E.
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8
+#EXTINF:-1 tvg-id="ENA K.E." tvg-name="ENA K.E." tvg-logo="https://assets.greektv.app/logos/enake.png" group-title="Regional",ENA K.E.
+https://anacon.org/app/chans/gr/enake.php
+#EXTINF:-1 tvg-id="E TV" tvg-name="E TV" tvg-logo="https://assets.greektv.app/logos/etvke.png" group-title="Regional",E TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://neon.streams.gr:8081/epsilontv/index.m3u8
+#EXTINF:-1 tvg-id="STAR B.E." tvg-name="STAR B.E." tvg-logo="https://assets.greektv.app/logos/starbe.png" group-title="Regional",STAR B.E.
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://gra1.crystalweb.net:1936/star/star/playlist.m3u8
+#EXTINF:-1 tvg-id="orestiadatv" tvg-name="ORESTIADA TV" tvg-logo="https://assets.greektv.app/logos/orestiada.png" group-title="Regional",ORESTIADA TV
+https://anacon.org/app/chans/gr/orestiadaimage
+#EXTINF:-1 tvg-id="diktyotv" tvg-name="DIKTYO TV" tvg-logo="https://assets.greektv.app/logos/diktyo.png" group-title="Regional",DIKTYO TV
+https://anacon.org/app/chans/gr/diktyoimage
+#EXTINF:-1 tvg-id="LYDIA" tvg-name="LYDIA" tvg-logo="https://assets.greektv.app/logos/lydia.png" group-title="Regional",LYDIA
+https://anacon.org/app/chans/gr/lydiaimage.php
+#EXTINF:-1 tvg-id="ORT" tvg-name="ORT" tvg-logo="https://assets.greektv.app/logos/ort.png" group-title="Regional",ORT
+https://anacon.org/app/chans/gr/ortimage.php
+#EXTINF:-1 tvg-id="ARKADIKI TV" tvg-name="ARKADIKI TV" tvg-logo="https://assets.greektv.app/logos/arkadiki.png" group-title="Regional",ARKADIKI TV
+https://anacon.org/app/chans/gr/arkadikiimage.php
+#EXTINF:-1 tvg-id="super" tvg-name="SUPER TV" tvg-logo="https://assets.greektv.app/logos/super.png" group-title="Regional",SUPER TV
+https://anacon.org/app/chans/gr/superimage.php
+#EXTINF:-1 tvg-id="THARRI" tvg-name="THARRI" tvg-logo="https://assets.greektv.app/logos/tharri.png" group-title="Regional",THARRI
+https://anacon.org/app/chans/gr/tharriimage.php
+#EXTINF:-1 tvg-id="IRIDA" tvg-name="IRIDA" tvg-logo="https://assets.greektv.app/logos/irida.png" group-title="Regional",IRIDA
+https://anacon.org/app/chans/gr/iridaimage.php
+#EXTINF:-1 tvg-id="VOLCANO" tvg-name="VOLCANO" tvg-logo="https://assets.greektv.app/logos/volcanotv.png" group-title="Regional",VOLCANO
+https://anacon.org/app/chans/gr/volcanoimage.php
+#EXTINF:-1 tvg-id="alithiatv" tvg-name="ALITHIA TV" tvg-logo="https://assets.greektv.app/logos/alitheiatv.png" group-title="Regional",ALITHIA TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://euc12.playlist.ttvnw.net/v1/playlist/CrQFixkXTCIznT92Be3CuGch9ves304aeoqIiJTJS-9HHsctpZK1_apN7TvVbDIRVCJ0XYViYR6lQebwYgCpzCzUYvzKnGe4qpLN3ipRj4rynZ4kh0uiVV5Gb7b3ymh54Itza-EOLiDSfGKqausEzIOBWjtNj2QTrNelQmvvwXIRGjc_VDzaD0aTiTedHDYg_SN0p5OaOFh_6XJNso6g9dK8oKa8_GfHs18muHBGenevBpH_7o0djB715tIIy3qD5zoxbC3eZnKwmZ2X5VfNXXoNXTkM3am0o8DSeaT7dDN83JKfvyQBuLJjmCbKYSeEiWHdUdAKcQvmSPKEuVKWh16594JcgVWRVsiGPd17dmJDMNXJ2CPOh151VxfkaI1ZPSLh4ekOoY37ZtJFz5nixbGciyU_-UjrMJRnb3z-XCrdZhTmROOTL2ewCLA2NFQn41aLbwoMJFkmJ3IZ9XgUMqn4THdCukjBGlfo7eEd5fcUm25l83HRJNtTkODb48E3WeeFUdWtt_VZ-yzuwORjQOTKbnodtkcZSBTxkrsqsGp5jgnm63ICdYWaCB57FEfOalqjzLjVydp8hju9nkgTMDmMR3rES5fy5VCpGWtlzdEEBLoe_2ZltMci_FNNU0D1EiC7TdYaOKsg7emOFutAiY6Hvw6DDpQujGbIVdDEdvbcHpiVkr9IRkf40A5nrW8jHAtdBHSMM2PPaUQFL7JRD3MfRTa9G1fkyMR0sRoPjNY5ZJyApmrdxyo4yBKrKeJ-4XEPjLwEWKyvj-K1G2V53c-U94gZZhNIJqAAyCCwXf8mkPoLE_OuQ9eGQ7LkRcd_wMC1HhtQ8hlWURXVzXaLlCDxuBjOjMr1KZ5-hQPKJVoLUktUxzBktm0Go6WbUiz-Cj_hmynyiJ0ObPrsn7n-SmF7C_0yZhkaDDxu1znUSdD3GyUeNiABKglldS13ZXN0LTIwoBA.m3u8
+#EXTINF:-1 tvg-id="sigma" tvg-name="SIGMA" tvg-logo="https://assets.greektv.app/logos/sigma.png" group-title="Pancypriot",SIGMA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ottstream4.primetel.com.cy/streaming-web/SigmaLive/playlist.m3u8
+#EXTINF:-1 tvg-id="PLUS CY" tvg-name="PLUS CY" tvg-logo="https://assets.greektv.app/logos/plus.png" group-title="Pancypriot",PLUS CY
+https://anacon.org/app/chans/cy/pluscyimage.php
+#EXTINF:-1 tvg-id="capitaltv" tvg-name="CAPITAL TV" tvg-logo="https://assets.greektv.app/logos/capital.png" group-title="Pancypriot",CAPITAL TV
+http://213.7.216.229:8888/udp/239.23.6.6:1234
+#EXTINF:-1 tvg-id="EXTRA CY" tvg-name="EXTRA CY" tvg-logo="https://assets.greektv.app/logos/onecy.png" group-title="Pancypriot",EXTRA CY
+http://213.7.216.229:8888/udp/239.23.6.5:1234
+#EXTINF:-1 tvg-id="FAROS TV" tvg-name="FAROS TV" tvg-logo="https://assets.greektv.app/logos/faros.png" group-title="Pancypriot",FAROS TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://s1.cystream.net/live/faros1/playlist.m3u8
+#EXTINF:-1 tvg-id="CITY CHANNEL" tvg-name="CITY CHANNEL" tvg-logo="https://assets.greektv.app/logos/citychannel.png" group-title="Pancypriot",CITY CHANNEL
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+#KODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fdev.aftermind.xyz%2F
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fdev.aftermind.xyz%2F
+https://dev.aftermind.xyz/edge-hls/unitrust/citychannel/index.m3u8?token=8TXWzhY3h6jrzqEqx
+#EXTINF:-1 tvg-id="FAROS CINEMA" tvg-name="FAROS CINEMA" tvg-logo="https://assets.greektv.app/logos/faroscine.png" group-title="Cinema",FAROS CINEMA
+https://anacon.org/app/chans/cy/faroscineimage
+#EXTINF:-1 tvg-id="TV IONIA" tvg-name="TV IONIA" tvg-logo="https://assets.greektv.app/logos/ionia.png" group-title="Cinema",TV IONIA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://lbgo.bozztv.com/ssh101/ssh101/tvioniathess/playlist.m3u8
+#EXTINF:-1 tvg-id="MUSIC HITS TV" tvg-name="MUSIC HITS TV" tvg-logo="https://assets.greektv.app/logos/musichit.png" group-title="Music",MUSIC HITS TV
+https://kick.com/api/v2/channels/musichitstv/livestream$InBsYXliYWNrX3VybCI6IiguKz8pIg==
+#EXTINF:-1 tvg-id="NRG91 TV" tvg-name="NRG91 TV" tvg-logo="https://assets.greektv.app/logos/nrg91.png" group-title="Music",NRG91 TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+http://tv.nrg91.gr:1935/onweb/live/playlist.m3u8
+#EXTINF:-1 tvg-id="BARAZA MUSIC" tvg-name="BARAZA MUSIC" tvg-logo="https://assets.greektv.app/logos/baraza.png" group-title="Music",BARAZA MUSIC
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://eco.streams.ovh:8081/barazatv/index.m3u8
+#EXTINF:-1 tvg-id="BARAZA HOUSE" tvg-name="BARAZA HOUSE" tvg-logo="https://assets.greektv.app/logos/baraza4.png" group-title="Music",BARAZA HOUSE
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://gra1.crystalweb.net:1936/barazadjmusic/barazadjmusic/playlist.m3u8
+#EXTINF:-1 tvg-id="BARAZA COFFE" tvg-name="BARAZA COFFE" tvg-logo="https://assets.greektv.app/logos/baraza2.png" group-title="Music",BARAZA COFFE
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8
+#EXTINF:-1 tvg-id="BARAZA RELAX" tvg-name="BARAZA RELAX" tvg-logo="https://assets.greektv.app/logos/baraza5.png" group-title="Music",BARAZA RELAX
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://rtmp.streams.ovh:1936/barazarelax/barazazararelax/barazarelax/playlist.m3u8
+#EXTINF:-1 tvg-id="BARAZA LAIKA" tvg-name="BARAZA LAIKA" tvg-logo="https://assets.greektv.app/logos/baraza6.png" group-title="Music",BARAZA LAIKA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://gra1.crystalweb.net:1936/barazatv/barazatv/playlist.m3u8
+#EXTINF:-1 tvg-id="TILEMOUSIKI" tvg-name="TILEMOUSIKI" tvg-logo="https://assets.greektv.app/logos/tilemousiki.png" group-title="Music",TILEMOUSIKI
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://live20.bozztv.com/akamaissh101/ssh101/tilemousiki/playlist.m3u8
+#EXTINF:-1 tvg-id="RELOAD" tvg-name="RELOAD" tvg-logo="https://assets.greektv.app/logos/reload.png" group-title="Music",RELOAD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://web.onair-radio.eu/video/video/playlist.m3u8
+#EXTINF:-1 tvg-id="KLIK TV" tvg-name="KLIK TV" tvg-logo="https://assets.greektv.app/logos/kliktv.png" group-title="Music",KLIK TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://cdn.onestreaming.com/klikfmcy/klikfmcyprus/playlist.m3u8
+#EXTINF:-1 tvg-id="ONAR TV" tvg-name="ONAR TV" tvg-logo="https://assets.greektv.app/logos/onar.png" group-title="Music",ONAR TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://stream.onarradio.com/hls/onartv.m3u8
+#EXTINF:-1 tvg-id="TOP WEB TV" tvg-name="TOP WEB TV" tvg-logo="https://assets.greektv.app/logos/topwebtv.png" group-title="Music",TOP WEB TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://webtv.topwebhost.gr:3565/stream/play.m3u8
+#EXTINF:-1 tvg-id="MESSINIA WEB TV" tvg-name="MESSINIA WEB TV" tvg-logo="https://assets.greektv.app/logos/messiniawebtv.png" group-title="Music",MESSINIA WEB TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+#KODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Frtmp.win%2F
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Frtmp.win%2F
+https://rtmp.win:3373/live/messiniatvlive.m3u8
+#EXTINF:-1 tvg-id="MULTICAST TV" tvg-name="MULTICAST TV" tvg-logo="https://assets.greektv.app/logos/multicast.png" group-title="Music",MULTICAST TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://mcv.streams.gr/stream/multicasttv/index.m3u8
+#EXTINF:-1 tvg-id="THAT'S 70S" tvg-name="THAT'S 70S" tvg-logo="https://assets.greektv.app/logos/now70.png" group-title="Music",THAT'S 70S
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="THAT'S 80S" tvg-name="THAT'S 80S" tvg-logo="https://assets.greektv.app/logos/now80.png" group-title="Music",THAT'S 80S
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="THAT'S 90S 00S" tvg-name="THAT'S 90S 00S" tvg-logo="https://assets.greektv.app/logos/now90.png" group-title="Music",THAT'S 90S 00S
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8
+#EXTINF:-1 tvg-id="THAT'S ROCK" tvg-name="THAT'S ROCK" tvg-logo="https://assets.greektv.app/logos/nowrock.png" group-title="Music",THAT'S ROCK
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="KEEDOO" tvg-name="KEEDOO" tvg-logo="https://assets.greektv.app/logos/keedoo.png" group-title="Kids",KEEDOO
+https://anacon.org/app/chans/gr/keedooimage.php
+#EXTINF:-1 tvg-id="SMILE CYPRUS" tvg-name="SMILE CYPRUS" tvg-logo="https://assets.greektv.app/logos/smilecy.png" group-title="Kids",SMILE CYPRUS
+https://anacon.org/app/chans/cy/smilecyimage.php
+#EXTINF:-1 tvg-id="SMILE THRAKI" tvg-name="SMILE THRAKI" tvg-logo="https://assets.greektv.app/logos/smileamth.png" group-title="Kids",SMILE THRAKI
+https://anacon.org/app/chans/gr/smileamthimage.php
+#EXTINF:-1 tvg-id="MR. BEAN CARTOON" tvg-name="MR. BEAN CARTOON" tvg-logo="https://assets.greektv.app/logos/mrbean.png" group-title="Kids",MR. BEAN CARTOON
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
+#EXTINF:-1 tvg-id="GRD CHANNEL" tvg-name="GRD CHANNEL" tvg-logo="https://assets.greektv.app/logos/grdchannel.png" group-title="Web TV",GRD CHANNEL
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://fr.crystalweb.net:1936/grdchannel/grdchannel/playlist.m3u8
+#EXTINF:-1 tvg-id="ESCAPE TV" tvg-name="ESCAPE TV" tvg-logo="https://assets.greektv.app/logos/escapemedia.png" group-title="Web TV",ESCAPE TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://rtmp.streams.ovh:8081/escapemedia/index.m3u8
+#EXTINF:-1 tvg-id="E.D. A.M.TH." tvg-name="E.D. A.M.TH." tvg-logo="https://assets.greektv.app/logos/ed.png" group-title="Web TV",E.D. A.M.TH.
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://gra1.crystalweb.net:1936/tvdelta/tvdelta/playlist.m3u8
+#EXTINF:-1 tvg-id="DTA" tvg-name="DTA" tvg-logo="https://assets.greektv.app/logos/dta.png" group-title="Web TV",DTA
+https://webinternetradio.eu:59820/dta.webm
+#EXTINF:-1 tvg-id="smile" tvg-name="SMILE TV" tvg-logo="https://assets.greektv.app/logos/smiletv2.png" group-title="Web TV",SMILE TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://rpn.bozztv.com/gusa/gusa-camerasmile/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-id="GAMINGLAB" tvg-name="GAMINGLAB" tvg-logo="https://assets.greektv.app/logos/gaming.png" group-title="Web TV",GAMINGLAB
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://fr.crystalweb.net:1936/gaminglab/gaminglab/playlist.m3u8
+#EXTINF:-1 tvg-id="ORTHODOXIA TV" tvg-name="ORTHODOXIA TV" tvg-logo="https://assets.greektv.app/logos/orthodoxia.png" group-title="Web TV",ORTHODOXIA TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://euc13.playlist.ttvnw.net/v1/playlist/CroF8cKeGfMxY5UEGWv5PddJLy9nCe17VsUW7MbjhLnPEDRY8-0KEGG1JXiefl-M_H86l3DyPxS1zXs27aDHcRk0iSU2CGp6CKHTVXg7Amqx6CA3pxERcXMJwxBO8B9Tn2pFOYlCKlhneV0dFo5S-IJdHbo32p7lLlpyQOfNE8okWA_DxMhaSTFdO1sQycFKfqsz8D--mM1QlQXuB4Bd_as3k3jIsCnganaVDei9VK30wqSo-3hB1BJmpHMuNvZUt1jYxC26pImelWGz-DplicVyLTMXS-g3GmNPNbRoKg7gT-ohQCXa9q4eYjl9hpusACQCFEHdtbvGE8PbXoI8s-5HE1M0Fp_kqXKDClWk0T5_KA2wJqfbSi8hTug9Bo4iTaC-EagirnUYGraiDE5yOLAXdP_U9BGAG8Y3oL3jmHPAQzsiXhd7AqYLFazb5IGuJ2YCPKY2W9mprb06AMZ0hGSiayIiajw9lf2d6xsKrBAylSYlZrWnqASpcxz73RRkgTEk5raja3QoR6KWeYiwrXvPT7TqqUzo9YJ6Gt9nWqpklNoyVZxcDZWhPRuxIqYW-ese8lzz9FB32ML38xnogIIz8r10GG8ezzDhlQHdO22U4ufTuNPw5HmDJXyNzpzO-nu8N19bqLRPeR-xAVscsEgtcRv9IZ_a-UVthxCAyBNad9cIFLXydolEYaUdf3vE8_Jn5ebCZ1TEeT4-kY3l8CHyBKiMo4TlO7-2Mypum2fHT4aCus6-aKB4TdfKSBV3O72lZwlMF6mFtd2Re8se6x6Ua2gGY9g5GBCJyRQ9IZCvIpmML5zyvyztyDb5izfgQesh4kTokp4pvArWLPGM4su5gVr1nEsLvg6wGgVU85dfo4feBhy2F4dNqi72cYyrDrxeaGwJt2PHNTdo82he5-HjMO7i2mcTe8-c91oaDPKMz0Q55GZhSnjFHyABKglldS13ZXN0LTIwoBA.m3u8
+#EXTINF:-1 tvg-id="ST.IOANNIS MANTOUDI" tvg-name="ST.IOANNIS MANTOUDI" tvg-logo="https://assets.greektv.app/logos/ioannis.png" group-title="Web TV",ST.IOANNIS MANTOUDI
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://mcv.streams.gr/stream/agiosioannistheologoslivetv/index.m3u8
+#EXTINF:-1 tvg-id="NS TV" tvg-name="NS TV" tvg-logo="https://assets.greektv.app/logos/nstv.png" group-title="Web TV",NS TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+#KODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Frtmp.win%2F
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Frtmp.win%2F
+https://rtmp.win:3882/live/nstv7live.m3u8
+#EXTINF:-1 tvg-id="XILAGANI TRADITION" tvg-name="XILAGANI TRADITION" tvg-logo="https://assets.greektv.app/logos/xilagani.png" group-title="Web TV",XILAGANI TRADITION
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://fr.crystalweb.net:1936/xiylaganiparadosi/xiylaganiparadosi/playlist.m3u8
+#EXTINF:-1 tvg-id="BEST HYBRID 1" tvg-name="BEST HYBRID 1" tvg-logo="https://assets.greektv.app/logos/besthybrid1.png" group-title="Web TV",BEST HYBRID 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://cdn5.smart-tv-data.com/best/besttv/best/playlist.m3u8
+#EXTINF:-1 tvg-id="BEST HYBRID 2" tvg-name="BEST HYBRID 2" tvg-logo="https://assets.greektv.app/logos/besthybrid2.png" group-title="Web TV",BEST HYBRID 2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://cdn5.smart-tv-data.com/best/hybrid2/best/playlist.m3u8
+#EXTINF:-1 tvg-id="ALFA SPORTS" tvg-name="ALFA SPORTS" tvg-logo="https://assets.greektv.app/logos/alfasports.png" group-title="Sports",ALFA SPORTS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+#KODIPROP:inputstream.adaptive.manifest_headers=Referer=https%3A%2F%2Fdev.aftermind.xyz%2F
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https%3A%2F%2Fdev.aftermind.xyz%2F
+https://dev.aftermind.xyz/edge-hls/unitrust/alfasports/index.m3u8?token=8TXWzhY3h6jrzqEqx
+#EXTINF:-1 tvg-id="RIK.Sat.gr" tvg-name="RIK SAT" tvg-logo="https://assets.greektv.app/logos/riksat.png" group-title="International",RIK SAT
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
+#EXTINF:-1 tvg-id="Euronews.Greek.gr" tvg-name="EURONEWS" tvg-logo="https://assets.greektv.app/logos/euronews.png" group-title="International",EURONEWS
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8
+#EXTINF:-1 tvg-id="TV5 MONDE" tvg-name="TV5 MONDE" tvg-logo="https://assets.greektv.app/logos/tv5.png" group-title="International",TV5 MONDE
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/variant.m3u8
+#EXTINF:-1 tvg-id="France.24.English.gr" tvg-name="FRANCE24 EN" tvg-logo="https://assets.greektv.app/logos/france24en.png" group-title="International",FRANCE24 EN
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.mimetype=application/vnd.apple.mpegurl
+https://d36oz8v9oj4l8b.cloudfront.net/v1/master/7b67fbda7ab859400a821e9aa0deda20ab7ca3d2/france24englishLive-v1/playlist.m3u8
+
+
